@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-import SearchBar from "./components/SearchBar";
-import MealCard from "./components/MealCard";
-import MealDetail from "./components/MealDetail";
+import SearchBar from "./components/SearchBar.jsx";
+import MealCard from "./components/MealCard.jsx";
+import MealDetail from "./components/MealDetail.jsx";
 
 function App() {
   const [meals, setMeals] = useState([]);
